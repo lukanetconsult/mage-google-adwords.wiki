@@ -1,5 +1,3 @@
-# FAQ
-
 ## There is no Google AdWords section in the system configuration of Google API
 
 Please try the following things:
