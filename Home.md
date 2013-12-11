@@ -1,5 +1,3 @@
-Welcome to the Wiki for our Google Adwords Tracking extension.
-
 # FAQ
 
 ## There is no Google AdWords section in the system configuration of Google API
