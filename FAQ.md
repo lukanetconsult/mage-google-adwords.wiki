@@ -1,3 +1,7 @@
+## How do I add the conversion tracking code to my store
+
+Please take a look at [[How to setup a conversion]]
+
 ## There is no Google AdWords section in the system configuration of Google API
 
 Please try the following things:
