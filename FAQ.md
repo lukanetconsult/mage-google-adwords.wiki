@@ -5,7 +5,7 @@ Please take a look at [[How to setup a conversion]]
 ## What does "Custom Action" field do?
 
 This field will only be used if "Page" is set to "Use Custom Action". You can enter
-any magento controller action in magento's layout handle notation.
+any magento controller action in magento's layout handle notation. The extension will then register the conversion's code in the before_body_end block in the layout.
 
 e.g. cms_index_index for index action in the index controller of the cms module.
 
