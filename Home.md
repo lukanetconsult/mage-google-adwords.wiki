@@ -2,6 +2,8 @@
 
 Due to the requests we're receiving here are some links that may help you with using the extension
 
+* [[Manual Installation]]
 * [[FAQ]]
 * [[How to setup a conversion]]
+
 
